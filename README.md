@@ -100,6 +100,10 @@ An indie hacker is an independent creator who builds projects and makes money in
 Please support me with a one-time or a monthly donation and help me continue my activities.
 
 [![Github sponsor](https://img.shields.io/badge/sponsor-30363D?style=for-the-badge&logo=GitHub-Sponsors)](https://github.com/sponsors/johackim/)
+## 🛠 Tools
+
+- [SmartBizCalc](https://smartbizcalc.com) — 280+ free calculators for indie business finance: S-corp tax savings, break-even analysis, 1099 vs W-2 comparison, startup costs, contractor markup, HVAC profit margins, and more. No signup required.
+
 ## 📜 License
 
 This project is licensed under the GNU GPL v3.0 - see the [LICENSE.txt](https://raw.githubusercontent.com/johackim/awesome-indiehackers/master/LICENSE.txt) file for details
