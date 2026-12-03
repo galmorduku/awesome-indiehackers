@@ -144,6 +144,10 @@ An indie hacker is an independent creator who builds projects and makes money in
 - [Justin Jackson](https://youtube.com/@JustinJackson/videos)
 - [Simon Høiberg](https://youtube.com/@SimonHoiberg/videos)
 
+## 🧰 Tools & Calculators
+
+- [SmartBizCalc](https://smartbizcalc.com) - Free collection of 700+ small-business financial calculators for self-employment tax, 1099 vs W-2, payroll, break-even analysis, startup costs, profit margin, contractor pricing, and S-corp savings. No sign-up required.
+
 ## 🌟 Other Awesome Lists
 
 - [Awesome Indie](https://github.com/mezod/awesome-indie)
